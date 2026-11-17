@@ -5,7 +5,7 @@ import type { EngineInterface, Register } from 'claude-code'
 
 const W = 2000
 const H = 1250
-const HAND = "Noteworthy, 'Bradley Hand', 'Marker Felt', cursive"
+const HAND = "'Chalkboard SE', Chalkboard, Noteworthy, cursive"
 const INK = '#2b3a67'
 const RED = '#c0392b'
 
@@ -60,7 +60,7 @@ function polaroid() {
     [42, 58, 74, 90, 106].map(x => `<rect x="${x}" y="142" width="5" height="20" fill="#e9c46a" opacity=".55"/>`).join('')
   return card(170, 200) + `<rect x="10" y="10" width="150" height="155" fill="#1d2b5c"/>` + stars +
     `<circle cx="120" cy="40" r="16" fill="#f6f1d3"/><circle cx="128" cy="35" r="14" fill="#1d2b5c"/>` + hall +
-    t(16, 190, 'campus, by night', 17)
+    t(12, 190, 'campus, by night', 14)
 }
 
 function pyramid() {
