@@ -1,0 +1,5 @@
+{
+  "name": "mzah-board",
+  "owner": { "name": "Mzah901" },
+  "plugins": [{ "name": "mzah-board", "source": "./" }]
+}
